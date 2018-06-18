@@ -1,6 +1,8 @@
 Tere Tulemast, TeamPurple "Andmebaaside" äppi wiki lehele.
 
 See klass teeb seda et kui paned appi tööle siis kohe alguses lööb ette appi logo mis on 4 sekuntit ees.
+
+
 public class LogoActivity extends AppCompatActivity {
     private static int SPLASH_TIME_OUT = 4000;
 
